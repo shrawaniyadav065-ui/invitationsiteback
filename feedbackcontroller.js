@@ -1,4 +1,4 @@
-const Feedback = require('../models/feedback');
+require("./feedback")
 
 const submitFeedback = async (req, res) => {
     try {
