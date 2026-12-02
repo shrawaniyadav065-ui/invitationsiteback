@@ -12,8 +12,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// 👆 FILE CHA NAV EXACT BAGH - Tuza file userRoutes.js asel tar hech lih
-const userRoutes = require("./routes/userRoutes");
+
 
 mongoose.connect(process.env.MONGO_URI)
     .then(() => console.log("Connected to Database"))
