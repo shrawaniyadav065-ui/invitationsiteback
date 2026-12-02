@@ -1,4 +1,4 @@
-const Contact = require('../models/contact');
+const Contact = require("./contact");
 
 const submitContact = async (req, res) => {
     try {
