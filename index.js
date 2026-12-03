@@ -2,9 +2,8 @@ const express = require("express");
 const cors = require("cors");
 const mongoose = require("mongoose");
 const dotenv = require("dotenv");
-require('./contactroutes')
-require('./feedbackroutes')
-require('./userRoutes')
+const contactRoutes = require('./routes/contactroutes');
+const feedbackRoutes = require('./routes/feedbackroutes');
 
 
 dotenv.config();
